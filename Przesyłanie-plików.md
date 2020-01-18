@@ -23,7 +23,7 @@ Kiedy użytkownik wysyłający wciśnie button inicjujący wysyłanie pliku spow
     });
     CheckFolderDriveExist(service, mynumber.ToString());
 ```    
-Następnie wyświetli się okno dialogowego w którym wysyłający może wybrać plik do przesłania po czym wiadomość z kluczem identyfikującym przesyłanie pliku i ścieżką dostępu do niego jest przesyłana do odbiorcy.
+Następnie wyświetli się okno dialogowego w którym wysyłający może wybrać plik do przesłania po czym wywołuje funkcję UploadToDrive, która wysyła plik do folderu użytkownika wysyłającego na Dysku Google. Następnie wiadomość z kluczem identyfikującym przesyłanie pliku i ścieżką dostępu do niego jest przesyłana do odbiorcy.
 
 ```C#
  string spath = "";
