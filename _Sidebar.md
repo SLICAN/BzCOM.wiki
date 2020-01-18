@@ -1,1 +1,1 @@
-* a
+*[https://github.com/SLICAN/BzCOM/wiki](Dokumentacja)
