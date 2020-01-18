@@ -1,1 +1,11 @@
-*[https://github.com/SLICAN/BzCOM/wiki](Dokumentacja)
+* [Strona glowna](https://github.com/SLICAN/BzCOM/wiki)
+* [Instalacja i Użytkowanie](https://github.com/SLICAN/BzCOM/wiki)
+* Funkcjonalności
+   * [Konwersacje](https://github.com/SLICAN/BzCOM/wiki)
+   * [Konwersacje grupowe](https://github.com/SLICAN/BzCOM/wiki)
+   * [Przesyłanie plików](https://github.com/SLICAN/BzCOM/wiki)
+   * [Udostępnianie ekranu](https://github.com/SLICAN/BzCOM/wiki)
+
+ 
+
+
