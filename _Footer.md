@@ -1,1 +1,1 @@
-[BzCOM 2018-2019](http://18g1.ukw.edu.pl/) [BzCOM 2019-2020](http://projektyzespolowe.ukw.edu.pl/zpi/19g3) [ZPI](http://projektyzespolowe.ukw.edu.pl/)
+[BzCOM 2018-2019](http://18g1.ukw.edu.pl/) | [BzCOM 2019-2020](http://projektyzespolowe.ukw.edu.pl/zpi/19g3)  | [ZPI](http://projektyzespolowe.ukw.edu.pl/)
