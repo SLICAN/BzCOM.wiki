@@ -1,5 +1,5 @@
 * [Strona glowna](https://github.com/SLICAN/BzCOM/wiki)
-* [Instalacja i Użytkowanie](https://github.com/SLICAN/BzCOM/wiki/Instalacja-i-użytkowanie)
+* [Instalacja i użytkowanie](https://github.com/SLICAN/BzCOM/wiki)
 * Funkcjonalności
    * [Konwersacje](https://github.com/SLICAN/BzCOM/wiki)
    * [Konwersacje grupowe](https://github.com/SLICAN/BzCOM/wiki)
