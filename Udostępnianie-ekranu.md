@@ -2,8 +2,7 @@
 Do zaimplementowania tej funkcjonalności skorzystano z biblioteki rdpencomapi firmy Microsoft.
 _[Dokumentacja biblioteki](https://docs.microsoft.com/en-us/windows/win32/api/rdpencomapi/)_
 
-## Działanie
-* ### Udostępnianie pulpitu
+* ## Udostępnianie pulpitu
    Wciśnięcie buttona odpowiedzialnego za udostępnienie pulpitu inicjuje sprawdzenie czy sesja udostępniania ekranu jest aktywna.   
    Jeżeli tak zostaje ona przerwana.   
    ```C#
@@ -38,7 +37,7 @@ _[Dokumentacja biblioteki](https://docs.microsoft.com/en-us/windows/win32/api/rd
                     messageSend = true;
                 }
    ```
-* ### Dołączanie do sesji
+* ## Dołączanie do sesji
    Klient otrzymuje zaproszenie z odpowiednim szyfrem je identyfikującym. Po wykryciu tego zdarzenia szyfr jest wykrywany i usuwany z wiadomości a następnie wiadomość ta jest przesyłana do funkcji TypeText z argumentem, który nadal identyfikuje ją jako zaproszenie.
 
    ```C#
