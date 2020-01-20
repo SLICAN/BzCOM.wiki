@@ -1,7 +1,6 @@
 # Przesyłanie plików
 Do zaimplementowania tej funkcjonalności skorzystano z GoogleDriveApi. [Dokumentacja Api](https://googleapis.dev/dotnet/Google.Apis.Drive.v3/latest/api/Google.Apis.Drive.v3.html)
-## Udostępnianie plików w konwersacji
-### Wysyłanie
+## Wysyłanie plików
 Kiedy użytkownik wysyłający wciśnie button inicjujący wysyłanie pliku spowoduje załadowanie danych potrzebnych do wymiany, a następnie wywołuje funkcję CheckFolderDriveExist, która sprawdza czy foldery użytkowników biorących udział w wymianie istnieją i tworzy je w przeciwnym wypadku.
 ```C#
     UserCredential credential;
@@ -53,7 +52,7 @@ Następnie wyświetli się okno dialogowego w którym wysyłający może wybrać
 ```
 Po tym wszystkim wywoływana jest funkcja DeleteAfter30, która wyszukuje pliki starsze niż 30 dni i usuwa je z dysku.
 
-### Pobieranie plików z dysku
+## Pobieranie plików z dysku
 Klient otrzymuje wiadomość z kluczem identyfikującym ją jako transfer plików i ścieżką dostępu do tego pliku.
 Po wykryciu tego zdarzenia szyfr jest wykrywany i usuwany z wiadomości a następnie wiadomość ta jest przesyłana do funkcji TypeText z argumentem, który nadal identyfikuje ją jako transfer plików.
 ```C#
